@@ -61,6 +61,6 @@ Am Wochenende oder nach 18 Uhr eine Mail an dich selbst schicken. Dialog erschei
 
 ## Changelog
 
-- 21.12.2026: Live-Test im klassischen Outlook bestanden, Mail außerhalb der Arbeitszeit am nächsten Arbeitstag 07:53 zugestellt. README: Verhalten beim Zurückhalten präzisiert, Hinweis auf alte VBA-Makros
+- 21.12.2026: Live-Test im klassischen Outlook bestanden: außerhalb der Arbeitszeit am nächsten Arbeitstag 07:53 zugestellt, in der Arbeitszeit sofort gesendet. README: Verhalten beim Zurückhalten präzisiert, Hinweis auf alte VBA-Makros
 - 20.12.2026 (1.0.1.0): Webdateien von `web/` nach `docs/` (Pages-Quelle), echte URL im Manifest, ProviderName `derwolle`. Manifest mit `office-addin-manifest validate` geprüft: gültig
 - 19.12.2026: Erste Fassung. Zielzeit 07:53, Arbeitsende 18:00 (das alte Makro griff erst ab 19:00), Feiertage Hamburg plus 24.12. und 31.12.
