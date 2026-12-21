@@ -39,7 +39,7 @@ Prüfen: `https://derwolle.github.io/outlook-sendeverzoegerung/sendeverzoegerung
 
 ### 4. Test
 
-Am Wochenende oder nach 18 Uhr eine Mail an dich selbst schicken. Dialog erscheint → „Verzögern“ → Hinweisleiste in der Mail → erneut Senden → Mail liegt bis 07:53 in „Geplant“ bzw. im Postausgang.
+Am Wochenende oder nach 18 Uhr eine Mail an dich selbst schicken. Dialog erscheint → „Verzögern“ → Hinweisleiste in der Mail → erneut Senden → Mail ist weder im Postausgang noch beim Empfänger, Exchange hält sie serverseitig zurück und stellt sie um 07:53 zu. Prüfen lässt sich das am Posteingang des Empfängers und am ersten `Received:`-Zeitstempel im Header.
 
 ## Bekannte Grenzen
 
@@ -47,6 +47,7 @@ Am Wochenende oder nach 18 Uhr eine Mail an dich selbst schicken. Dialog erschei
 - Smart Alerts braucht Internet, offline greift die Prüfung nicht
 - Im neuen Outlook die Mail nicht verlassen, solange die Prüfung läuft
 - Zeitzone ist die des Rechners
+- Läuft im klassischen Outlook noch ein altes VBA-Makro mit `Application_ItemSend`, greift es nach dem Add-in und kann die gesetzte Zustellzeit aushebeln. Das Makro vorher abschalten
 
 ## Dateien
 
@@ -60,5 +61,6 @@ Am Wochenende oder nach 18 Uhr eine Mail an dich selbst schicken. Dialog erschei
 
 ## Changelog
 
+- 21.12.2026: Live-Test im klassischen Outlook bestanden, Mail außerhalb der Arbeitszeit am nächsten Arbeitstag 07:53 zugestellt. README: Verhalten beim Zurückhalten präzisiert, Hinweis auf alte VBA-Makros
 - 20.12.2026 (1.0.1.0): Webdateien von `web/` nach `docs/` (Pages-Quelle), echte URL im Manifest, ProviderName `derwolle`. Manifest mit `office-addin-manifest validate` geprüft: gültig
 - 19.12.2026: Erste Fassung. Zielzeit 07:53, Arbeitsende 18:00 (das alte Makro griff erst ab 19:00), Feiertage Hamburg plus 24.12. und 31.12.
